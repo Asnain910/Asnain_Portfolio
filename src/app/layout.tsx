@@ -6,8 +6,8 @@ import { ThemeProvider } from "@/components/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Asnain Siddiqui | Full Stack Developer",
-  description: "Antigravity Portfolio of Asnain Siddiqui",
+  title: "Asnain Siddiqui | Software Developer",
+  description: "Portfolio of Asnain Siddiqui",
 };
 
 export default function RootLayout({

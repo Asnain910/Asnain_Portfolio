@@ -46,19 +46,19 @@ export const experience = [
         description: "Worked on live projects including an Affiliate Platform (Ipshopy) and IP Shipment System, contributing to both frontend and backend development. Built responsive UI components, integrated APIs, and handled database operations to ensure smooth functionality. Gained hands-on experience in full-stack development, debugging, and deploying real-world features in a production environment.",
     },
     {
-        role: "Software Development Intern",
+        role: "Software Developer Intern",
         company: "Bluestock™",
         period: "Aug 2025 – Sep 2025",
         description: "Contributed to a financial analytics platform using MERN Stack and Django. Built scalable frontend components with React.js, Redux, and TypeScript, and developed optimized REST APIs for financial data processing. Managed hybrid databases (MongoDB and PostgreSQL/MySQL) and collaborated in Agile sprints.",
     },
     {
-        role: "Web Developer Intern",
+        role: "Software Developer Intern",
         company: "DC InfoTech Pvt Ltd",
         period: "Jan 2025 – Apr 2025",
         description: "Delivered 6 real-world projects across analytics and management systems. Developed responsive UIs with React.js and Tailwind CSS, designed secure REST APIs with Node.js/Express.js & Django REST Framework, and integrated Firebase for real-time dashboards utilizing D3.js and Chart.js.",
     },
     {
-        role: "Full Stack Web Developer Intern",
+        role: "Software Developer Intern",
         company: "TECHPLEMENT",
         period: "Jan 2025 – Feb 2025",
         description: "Completed a one-month intensive internship focused on building and deploying MERN and Django REST Framework apps. Built interactive React frontends, modular APIs, integrated MongoDB/MySQL, and handled deployment via Render/GitHub Actions.",
